@@ -1,0 +1,12 @@
+# Core MCP dependencies
+mcp>=0.9.0
+python-dotenv>=1.0.0
+
+# MongoDB driver
+pymongo>=4.6.0
+
+# OpenAI SDK (for client examples)
+openai>=1.3.0
+
+# Optional: For enhanced development
+ipython>=8.12.0

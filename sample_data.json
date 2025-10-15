@@ -1,0 +1,110 @@
+[
+  {
+    "title": "OpenAI Releases GPT-5 with Enhanced Reasoning",
+    "source": "TechCrunch",
+    "summary": "OpenAI announces GPT-5 with breakthrough reasoning capabilities and multimodal understanding. The new model demonstrates significant improvements in complex problem-solving and long-context understanding.",
+    "topic": "AI",
+    "published_at": "2025-10-15T10:30:00Z",
+    "url": "https://techcrunch.com/2025/10/15/openai-gpt5-release",
+    "author": "Sarah Johnson"
+  },
+  {
+    "title": "AI Regulation Framework Approved by EU Parliament",
+    "source": "Reuters",
+    "summary": "European Union finalizes comprehensive AI regulation framework focusing on safety and transparency. New rules require risk assessments for high-impact AI systems.",
+    "topic": "AI",
+    "published_at": "2025-10-14T15:45:00Z",
+    "url": "https://reuters.com/technology/eu-ai-regulation-2025",
+    "author": "Michael Chen"
+  },
+  {
+    "title": "Google DeepMind Achieves Protein Folding Breakthrough",
+    "source": "Nature",
+    "summary": "AlphaFold 3 demonstrates 99% accuracy in predicting complex protein structures, revolutionizing drug discovery and biological research.",
+    "topic": "AI",
+    "published_at": "2025-10-13T08:20:00Z",
+    "url": "https://nature.com/articles/alphafold3-breakthrough",
+    "author": "Dr. Emily Watson"
+  },
+  {
+    "title": "Stock Market Reaches All-Time High Amid Tech Rally",
+    "source": "Bloomberg",
+    "summary": "Major indices surge as technology sector leads market rally. S&P 500 crosses 6,000 points for the first time in history.",
+    "topic": "finance",
+    "published_at": "2025-10-15T14:00:00Z",
+    "url": "https://bloomberg.com/news/markets/record-high-2025",
+    "author": "David Martinez"
+  },
+  {
+    "title": "Federal Reserve Holds Interest Rates Steady",
+    "source": "Wall Street Journal",
+    "summary": "Fed maintains current rate policy citing balanced inflation and employment data. Markets react positively to dovish tone.",
+    "topic": "finance",
+    "published_at": "2025-10-12T16:30:00Z",
+    "url": "https://wsj.com/articles/fed-rate-decision-oct-2025",
+    "author": "Jennifer Lee"
+  },
+  {
+    "title": "Cryptocurrency Market Sees Major Consolidation",
+    "source": "CoinDesk",
+    "summary": "Bitcoin stabilizes around $75K as institutional adoption continues. Ethereum upgrades enhance network scalability.",
+    "topic": "finance",
+    "published_at": "2025-10-11T11:15:00Z",
+    "url": "https://coindesk.com/markets/2025/10/11/crypto-consolidation",
+    "author": "Alex Kumar"
+  },
+  {
+    "title": "New Quantum Computing Chip Breaks Performance Records",
+    "source": "MIT Technology Review",
+    "summary": "IBM unveils 1,000+ qubit quantum processor with unprecedented error correction capabilities, marking major milestone in quantum computing.",
+    "topic": "technology",
+    "published_at": "2025-10-14T09:00:00Z",
+    "url": "https://technologyreview.com/2025/10/14/quantum-breakthrough",
+    "author": "Robert Zhang"
+  },
+  {
+    "title": "5G Network Coverage Reaches 90% of US Population",
+    "source": "The Verge",
+    "summary": "Major carriers complete nationwide 5G rollout, enabling new applications in IoT, autonomous vehicles, and smart cities.",
+    "topic": "technology",
+    "published_at": "2025-10-13T13:45:00Z",
+    "url": "https://theverge.com/2025/10/13/5g-coverage-milestone",
+    "author": "Lisa Park"
+  },
+  {
+    "title": "Breakthrough in Battery Technology Promises 1000-Mile Range EVs",
+    "source": "IEEE Spectrum",
+    "summary": "New solid-state battery design achieves 5x energy density of current lithium-ion cells, potentially revolutionizing electric vehicles.",
+    "topic": "technology",
+    "published_at": "2025-10-12T10:20:00Z",
+    "url": "https://spectrum.ieee.org/solid-state-battery-2025",
+    "author": "Dr. Thomas Anderson"
+  },
+  {
+    "title": "SpaceX Successfully Lands Starship on Mars",
+    "source": "Space.com",
+    "summary": "Historic achievement as first crewed mission reaches Mars surface. Astronauts begin establishing research base.",
+    "topic": "space",
+    "published_at": "2025-10-10T18:30:00Z",
+    "url": "https://space.com/spacex-mars-landing-2025",
+    "author": "Maria Rodriguez"
+  },
+  {
+    "title": "Climate Summit Yields Historic Carbon Reduction Agreement",
+    "source": "BBC News",
+    "summary": "190 nations commit to net-zero emissions by 2050 with binding enforcement mechanisms. Largest climate accord in history.",
+    "topic": "climate",
+    "published_at": "2025-10-09T12:00:00Z",
+    "url": "https://bbc.com/news/climate-summit-2025",
+    "author": "James Wilson"
+  },
+  {
+    "title": "New Alzheimer's Drug Shows 80% Efficacy in Late-Stage Trials",
+    "source": "The Lancet",
+    "summary": "Groundbreaking treatment demonstrates unprecedented success in slowing cognitive decline. FDA fast-track approval expected.",
+    "topic": "health",
+    "published_at": "2025-10-08T08:45:00Z",
+    "url": "https://thelancet.com/journals/lancet/article/alzheimers-2025",
+    "author": "Dr. Patricia Green"
+  }
+]

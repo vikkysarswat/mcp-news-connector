@@ -1,0 +1,60 @@
+{
+  "name": "news-connector",
+  "description": "MCP connector for fetching news articles from MongoDB database",
+  "version": "1.0.0",
+  "type": "mcp-server",
+  "author": "AI Engineer",
+  "tools": [
+    {
+      "name": "get_news",
+      "description": "Fetch news articles from MongoDB based on topic, limit, and sort order",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "description": "Filter articles by topic/category (e.g., 'AI', 'finance', 'technology')"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Maximum number of articles to return",
+            "default": 5,
+            "minimum": 1,
+            "maximum": 50
+          },
+          "sort": {
+            "type": "string",
+            "description": "Sort order: 'latest' for newest first, 'oldest' for oldest first",
+            "enum": ["latest", "oldest"],
+            "default": "latest"
+          }
+        },
+        "required": []
+      }
+    }
+  ],
+  "schemas": {
+    "NewsArticle": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Article headline"
+        },
+        "source": {
+          "type": "string",
+          "description": "News source or publication"
+        },
+        "summary": {
+          "type": "string",
+          "description": "Brief article summary"
+        },
+        "published_at": {
+          "type": "string",
+          "description": "Publication timestamp (ISO 8601 format)"
+        }
+      },
+      "required": ["title", "source", "summary", "published_at"]
+    }
+  }
+}
